@@ -190,20 +190,4 @@ If port 8501 is already in use, modify the `run_app.bat` file to use a different
 
 This project is open source and available for educational purposes.
 
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome! Feel free to check issues page.
-
-## 👨‍💻 Author
-
-Created with ❤️ for better learning experiences
-
-## 🙏 Acknowledgments
-
-- NLTK team for natural language processing tools
-- Streamlit for the amazing web framework
-- Python community for excellent libraries
-
----
-
 **Happy Learning! 🎓**
